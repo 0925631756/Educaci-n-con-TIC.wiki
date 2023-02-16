@@ -1,0 +1,1 @@
+![](http://pulsosocial.com/wp-content/uploads/2013/06/Educaci%C3%B3n-y-TIC.jpg)
